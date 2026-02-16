@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Code Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="title">Online Code Editor</h1>
+
+  <div class="container">
+    <!-- Editors -->
+    <div class="editor">
+      <label>HTML</label>
+      <textarea id="htmlCode" placeholder="Write HTML here..."></textarea>
+    </div>
+
+    <div class="editor">
+      <label>CSS</label>
+      <textarea id="cssCode" placeholder="Write CSS here..."></textarea>
+    </div>
+
+    <div class="editor">
+      <label>JavaScript</label>
+      <textarea id="jsCode" placeholder="Write JavaScript here..."></textarea>
+    </div>
+
+    <!-- Output -->
+    <div class="output">
+      <label>Output</label>
+      <iframe id="outputFrame"></iframe>
+    </div>
+  </div>
+
+  <div class="buttons">
+    <button onclick="runCode()">Run Code</button>
+    <button onclick="resetCode()">Reset</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
